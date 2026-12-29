@@ -1,0 +1,403 @@
+#awards h1 {
+  font:
+    400 35px/1.18 Georgia,
+    'Times New Roman',
+    serif;
+  color: var(--ink);
+  letter-spacing: -0.028em;
+  text-transform: none;
+  margin: 0;
+  padding: 22px 0 18px;
+}
+#awards article {
+  border-top: 1px solid var(--rule);
+  position: relative;
+  display: grid;
+  align-items: baseline;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 20px;
+  padding: 19px 0;
+  margin: 0;
+}
+#awards :is(#recognition, #academic-honors):focus {
+  outline: none;
+}
+#awards :is(a, button):focus-visible {
+  outline: 2px solid #405e7e;
+  outline-offset: 4px;
+  border-radius: 5px;
+}
+#awards h2 {
+  color: var(--ink);
+  font: 500 18px/1.36 var(--face);
+  letter-spacing: -0.014em;
+  text-transform: none;
+  margin: 0;
+  text-wrap: pretty;
+}
+#awards p {
+  margin: 4px 0 0;
+  font: 400 15px/1.5 var(--face);
+  color: var(--copy);
+  letter-spacing: 0;
+  text-wrap: pretty;
+}
+#awards time {
+  color: var(--muted);
+  font: 400 13.5px/1.5 var(--face);
+  font-variant-numeric: tabular-nums;
+  grid-column: -2;
+  grid-row: 1;
+  align-self: baseline;
+}
+#awards .aw-term {
+  display: inline-block;
+  white-space: nowrap;
+}
+#awards .aw-plain h2 {
+  font-size: 16px;
+  letter-spacing: -0.008em;
+}
+#awards .aw-plain p {
+  font-size: 14.5px;
+  color: var(--muted);
+  grid-column: 1/-1;
+}
+#awards .aw-entry {
+  grid-template-columns: clamp(190px, 26vw, 232px) minmax(0, 1fr);
+  grid-template-areas: 'image copy' 'image source';
+  align-items: center;
+  column-gap: 26px;
+  padding: 20px 0;
+}
+#awards .aw-copy {
+  grid-area: copy;
+  align-self: end;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 18px;
+}
+#awards .aw-copy p {
+  grid-column: 1/-1;
+}
+#awards .aw-entry > .aw-source,
+#awards .aw-presenter {
+  grid-area: source;
+  align-self: start;
+  justify-self: start;
+  font: 400 13.5px/1.45 var(--face);
+}
+#awards .aw-presenter {
+  margin: 7px 0 0;
+  text-wrap: balance;
+}
+#awards .aw-source {
+  min-height: 35px;
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  margin: 2px 0 -7px;
+  color: var(--copy);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #a3afbd;
+  text-decoration-thickness: 1px;
+}
+#awards .aw-source:hover {
+  color: var(--ink) !important;
+  text-decoration-color: currentColor;
+}
+#awards .aw-open {
+  grid-area: image;
+  align-self: center;
+  position: relative;
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  background: white;
+  border: 0;
+  padding: 0;
+  box-shadow: none;
+  overflow: hidden;
+  line-height: 1;
+  border-radius: 8px;
+  cursor: zoom-in;
+  transition:
+    transform 0.23s cubic-bezier(0.2, 0.75, 0.27, 1),
+    box-shadow 0.23s ease;
+}
+#awards .aw-frame {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  border-radius: inherit;
+  aspect-ratio: 1.5;
+}
+#awards .aw-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  max-width: none;
+  margin: 0;
+  position: absolute;
+  inset: 0;
+}
+#awards .aw-frame[data-image='dd'] {
+  aspect-ratio: 620/484;
+}
+#awards .aw-frame[data-image='ms23'] {
+  aspect-ratio: 1.65;
+}
+#awards .aw-win .aw-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--aw-outline, var(--rule));
+  border-radius: inherit;
+  pointer-events: none;
+  transition: border-color 0.2s ease;
+}
+#awards :is([data-image='dd'], [data-image='ms23']) img {
+  object-fit: contain;
+}
+#awards .aw-win .aw-original {
+  box-sizing: border-box;
+  padding: 4px;
+}
+/* Leave the diagram’s lower-right provider label clear of the expand control. */
+#awards .aw-win [data-image='dd'] {
+  box-sizing: content-box;
+  padding-bottom: 12px;
+}
+#awards .aw-win [data-image='dd'] img {
+  object-position: center top;
+}
+#awards [data-image='eminence'] img {
+  object-position: 50% 37%;
+}
+#awards [data-image='poster'] img {
+  width: 287.66%;
+  height: auto;
+  left: -19.36%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+#awards .aw-expand {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 5px 0 0 0;
+  background: var(--aw-cue, #14273cc7);
+  color: var(--aw-icon, white);
+  transition:
+    background-color 0.19s,
+    color 0.19s;
+}
+#awards .aw-expand svg {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.29s cubic-bezier(0.2, 0.75, 0.27, 1);
+}
+#awards .aw-win {
+  --aw-cue: #edf1f5;
+  --aw-icon: #4e6178;
+}
+#awards .aw-open:is(:focus-visible, :active) {
+  --aw-outline: #859bb2;
+  --aw-cue: var(--ink);
+  --aw-icon: white;
+}
+@media (hover: hover) and (pointer: fine) {
+  #awards .aw-open:hover {
+    --aw-outline: #a0b2c5;
+    --aw-cue: var(--ink);
+    --aw-icon: white;
+    box-shadow:
+      0 14px 28px -11px #19293e40,
+      0 3px 8px -3px #19293e1c;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #awards .aw-open:hover {
+    transform: translateY(-3px) scale(1.06);
+    transition-duration: 0.34s, 0.3s;
+  }
+  #awards .aw-open:hover .aw-expand svg {
+    transform: scale(1.2);
+  }
+  @media (max-width: 600px) {
+    #awards .aw-open:hover {
+      transform: translateY(-1px) scale(1.025);
+    }
+  }
+}
+#award-view {
+  width: min(690px, 94vw);
+  max-width: none;
+  max-height: 92vh;
+  max-height: 92dvh;
+  padding: 0;
+  background: white;
+  border: 0;
+  border-radius: 12px;
+  overscroll-behavior: contain;
+  color: var(--ink);
+}
+#award-view::backdrop {
+  background: #0e1d32a8;
+  backdrop-filter: blur(4px);
+}
+#award-view .aw-controls {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding: 7px 12px;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+#award-view .aw-controls button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: var(--copy) !important;
+  border: 1px solid transparent;
+}
+#award-view .aw-controls button:is(:hover, :focus-visible) {
+  background: #eef2f6;
+}
+#award-view .aw-controls svg {
+  width: 20px;
+  height: 20px;
+}
+#award-view .aw-position {
+  font: 400 14px/1.5 var(--face);
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+#award-view .aw-close {
+  margin-left: auto;
+}
+#award-view figure {
+  margin: 0;
+  padding: 0 22px 22px;
+  text-align: center;
+}
+#award-view .aw-frame {
+  margin: auto;
+  max-width: min(600px, 88vh);
+  border-radius: 7px;
+  aspect-ratio: 600/399;
+}
+#award-view .aw-frame[data-image='poster'] {
+  max-width: min(468px, 65vh);
+  aspect-ratio: 470/415;
+}
+#award-view .aw-frame[data-image='eminence'] {
+  max-width: min(590px, 62vh);
+  aspect-ratio: 1484/1442;
+}
+#award-view .aw-frame[data-image='ms23'] {
+  aspect-ratio: 1088/480;
+  max-width: min(646px, 120vh);
+}
+#award-view .aw-frame[data-image='dd'] {
+  aspect-ratio: 620/484;
+  max-width: min(620px, 77vh);
+}
+#awards #award-title {
+  margin-top: 16px;
+  font-size: 18px;
+  text-wrap: balance;
+}
+#award-view .aw-caption {
+  font-size: 14px;
+  color: var(--muted);
+  text-wrap: balance;
+}
+@media (max-width: 760px) {
+  #awards h1 {
+    font-size: 31px;
+    padding: 15px 0 13px;
+  }
+  #awards .aw-entry {
+    grid-template-columns: 180px minmax(0, 1fr);
+    column-gap: 16px;
+  }
+  #awards .aw-entry h2 {
+    font-size: 17px;
+  }
+  #award-view figure {
+    padding: 0 13px 18px;
+  }
+}
+@media (max-width: 600px) {
+  #awards .aw-entry {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'copy' 'image' 'source';
+    padding: 19px 0;
+  }
+  #awards .aw-open {
+    margin-top: 12px;
+  }
+  #awards .aw-copy {
+    column-gap: 12px;
+  }
+  #awards .aw-entry h2 {
+    text-wrap: balance;
+  }
+  #awards .aw-entry p {
+    font-size: 14.5px;
+  }
+  #awards .aw-entry > .aw-source,
+  #awards .aw-entry .aw-presenter {
+    margin-top: 5px;
+    font-size: 13px;
+  }
+  #awards .aw-plain {
+    padding: 16px 0;
+    column-gap: 12px;
+  }
+  #awards .aw-plain h2 {
+    font-size: 15.5px;
+    text-wrap: balance;
+  }
+  #awards .aw-plain p {
+    font-size: 14px;
+  }
+  #awards .aw-photo .aw-frame {
+    aspect-ratio: 1.55;
+  }
+  #awards .aw-frame[data-image='ms23'] {
+    aspect-ratio: 2.09;
+  }
+  #awards time {
+    font-size: 13px;
+    line-height: 1.3;
+  }
+  #awards #award-title {
+    font-size: 16px;
+  }
+}
+@media (max-width: 390px) {
+  #awards h1 {
+    font-size: 29px;
+  }
+}
+@media (max-width: 350px) {
+  #awards h1 {
+    font-size: 27px;
+  }
+  #awards .aw-entry h2 {
+    font-size: 16px;
+  }
+}
