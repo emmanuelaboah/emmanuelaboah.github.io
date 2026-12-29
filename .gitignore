@@ -1,0 +1,18 @@
+# Local development
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+.venv/
+.playwright-mcp/
+node_modules/
+playwright-report/
+test-results/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
