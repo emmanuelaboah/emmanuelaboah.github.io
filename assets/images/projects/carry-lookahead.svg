@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="624" viewBox="0 0 1200 624"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Carry lookahead across four 4-bit groups</title>
+  <desc id="desc">Each group sends propagate and generate signals to shared logic that combines them with the incoming carry to compute the carries at bits 4, 8, 12 and 16.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#48617b"/>
+    </marker>
+    <g id="group">
+      <rect x="-112" y="52" width="224" height="106" rx="12" fill="#e5edf7" stroke="#7794b0" stroke-width="3"/>
+      <g stroke="#48617b" stroke-width="5" marker-end="url(#arrow)">
+        <path d="M0 158v129"/>
+        <path d="M0 403v90"/>
+      </g>
+      <text x="23" y="235" font-size="34" text-anchor="start" fill="#405974">P, G</text>
+    </g>
+  </defs>
+  <rect width="1200" height="624" fill="#f9fbfd"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="40" text-anchor="middle" fill="#1c3953">
+    <use href="#group" x="232"/>
+    <use href="#group" x="494"/>
+    <use href="#group" x="756"/>
+    <use href="#group" x="1018"/>
+    <text x="232" y="119">Bits 0–3</text>
+    <text x="494" y="119">Bits 4–7</text>
+    <text x="756" y="119">Bits 8–11</text>
+    <text x="1018" y="119">Bits 12–15</text>
+    <text x="65" y="305">C₀</text>
+    <path d="M30 345h86" stroke="#48617b" stroke-width="5" marker-end="url(#arrow)"/>
+    <rect x="120" y="289" width="1010" height="114" rx="12" fill="#087973"/>
+    <text x="625" y="361" font-size="44" fill="#fff" font-weight="bold">Group carry lookahead</text>
+    <g font-size="46">
+      <text x="232" y="552">C₄</text>
+      <text x="494" y="552">C₈</text>
+      <text x="756" y="552">C₁₂</text>
+      <text x="1018" y="552">C₁₆</text>
+    </g>
+  </g>
+</svg>

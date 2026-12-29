@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="624" viewBox="0 0 1200 624"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Estimated delay by number of decoder stages</title>
+  <desc id="desc">Logical effort estimates for two through six stages. Five stages gave the lowest delay at 26.44 normalized units.</desc>
+  <rect width="1200" height="624" fill="#f9fbfd"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#1c3953">
+    <g font-size="37" font-weight="bold">
+      <text x="54" y="77">Stages</text>
+      <text x="228" y="77">Estimated delay (normalized)</text>
+    </g>
+    <!-- Table 1 in the design report. Bar lengths use 12 units per unit of delay. -->
+    <g fill="#55759f">
+      <rect x="228" y="130" width="714.48" height="44" rx="4"/>
+      <rect x="228" y="222" width="406.2" height="44" rx="4"/>
+      <rect x="228" y="314" width="329.28" height="44" rx="4"/>
+      <rect x="228" y="406" width="317.28" height="44" rx="4" fill="#087973"/>
+      <rect x="228" y="498" width="321.84" height="44" rx="4"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="116" y="166">2</text>
+      <text x="116" y="258">3</text>
+      <text x="116" y="350">4</text>
+      <text x="116" y="442" font-weight="bold" fill="#066861">5</text>
+      <text x="116" y="534">6</text>
+    </g>
+    <text x="970" y="166">59.54</text>
+    <text x="662" y="258">33.85</text>
+    <text x="585" y="350">27.44</text>
+    <text x="573" y="442" font-weight="bold" fill="#066861">26.44</text>
+    <text x="578" y="534">26.82</text>
+  </g>
+</svg>
