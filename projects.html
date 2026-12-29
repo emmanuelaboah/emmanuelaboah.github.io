@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Machine Learning and Engineering Projects | Emmanuel Aboah Boateng</title>
+
+    <meta
+      name="description"
+      content="Explore an interactive anomaly detection example, computer vision studies, software experiments, embedded systems and circuit designs.">
+    <link rel="canonical" href="https://emmanuelaboah.github.io/projects.html">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <meta property="og:site_name" content="Emmanuel Aboah Boateng">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Machine Learning and Engineering Projects | Emmanuel Aboah Boateng">
+    <meta
+      property="og:description"
+      content="Explore an interactive anomaly detection example, computer vision studies, software experiments, embedded systems and circuit designs.">
+    <meta property="og:url" content="https://emmanuelaboah.github.io/projects.html">
+    <meta property="og:image" content="https://emmanuelaboah.github.io/assets/images/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Emmanuel Aboah Boateng, Ph.D. — Agentic AI, post-training and search">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://emmanuelaboah.github.io/#person",
+            "name": "Emmanuel Aboah Boateng",
+            "url": "https://emmanuelaboah.github.io/",
+            "image": "https://emmanuelaboah.github.io/assets/images/portrait.webp",
+            "jobTitle": "Senior Machine Learning Engineer",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "DoorDash",
+              "url": "https://www.doordash.com/"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/emmanuel-aboah-boateng/",
+              "https://scholar.google.com/citations?user=yWKg-kcAAAAJ&hl=en",
+              "https://github.com/emmanuelaboah"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://emmanuelaboah.github.io/#website",
+            "url": "https://emmanuelaboah.github.io/",
+            "name": "Emmanuel Aboah Boateng",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://emmanuelaboah.github.io/#person"
+            }
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://emmanuelaboah.github.io/projects.html#webpage",
+            "name": "Machine Learning and Engineering Projects | Emmanuel Aboah Boateng",
+            "url": "https://emmanuelaboah.github.io/projects.html",
+            "description": "Explore an interactive anomaly detection example, computer vision studies, software experiments, embedded systems and circuit designs.",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://emmanuelaboah.github.io/#website"
+            },
+            "about": {
+              "@id": "https://emmanuelaboah.github.io/#person"
+            }
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="assets/portfolio/site.css">
+    <link rel="stylesheet" href="assets/portfolio/projects.css">
+    <script src="assets/portfolio/site.js" defer></script>
+    <script src="assets/portfolio/projects.js" defer></script>
+  </head>
+  <body class="page-projects">
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div id="wrapper" tabindex="-1">
+      <header id="header">
+        <div class="inner">
+          <div class="subhead">
+            <a class="homeid" href="index.html" title="Back to home" aria-label="Emmanuel Aboah Boateng — Home"
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+              >
+                <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.3v-7.5H9.3V21H4a1 1 0 0 1-1-1Z" /></svg
+              >Emmanuel Aboah Boateng</a
+            >
+            <nav class="sectnav" aria-label="Portfolio sections">
+              <a href="intro.html">About</a>
+              <a href="research.html">Research</a>
+              <a href="work.html">Experience</a>
+              <a href="honors.html">Awards</a>
+              <a href="projects.html" aria-current="page">Projects</a>
+            </nav>
+          </div>
+          <a href="#menu" id="toggle" aria-label="Open menu"
+            ><svg
+              aria-hidden="true"
+              width="26"
+              height="24"
+              viewBox="0 0 26 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M0 5H26M0 12H26M0 19H26" /></svg
+          ></a>
+        </div>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="inner">
+          <section class="sub" id="projects" tabindex="-1">
+            <div class="pj-head">
+              <h1>Projects</h1>
+              <nav aria-label="Project sections" class="pj-nav">
+                <a href="#ml" aria-current="location">AI &amp; ML</a><a href="#systems">Software</a
+                ><a href="#hardware">Hardware</a>
+              </nav>
+            </div>
+            <section id="ml" tabindex="-1">
+              <h2 class="pj-sr">AI and machine learning</h2>
+              <article class="pj-entry" id="project-histogram" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Model evaluation · Python package</div>
+                  <h3>Decision Score Histogram</h3>
+                  <p id="pj-desc">
+                    At a threshold of zero, this detector is 92.8% accurate but misses one in five anomalies. The
+                    sample contains 1,000 synthetic observations.
+                    <span id="pj-instruction">Adjust the threshold to see how the errors change.</span>
+                  </p>
+                </div>
+                <div class="pj-demo" role="group" aria-label="Anomaly detection example">
+                  <div class="pj-key"><span>900 normal</span><span id="pj-normal">52 false alarms</span></div>
+                  <div
+                    class="pj-bars"
+                    aria-hidden="true"
+                    data-counts="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 6 7 7 11 19 27 22 43 52 47 45 78 69 63 78 79 48 52 32 25 27 19 18 8 7 3 3 0 2 1 0 0 0 0 0"
+                  ></div>
+                  <div class="pj-key"><span>100 anomalies</span><span id="pj-anomaly">20 missed</span></div>
+                  <div
+                    class="pj-bars"
+                    aria-hidden="true"
+                    data-counts="0 1 0 0 0 1 0 0 0 0 0 0 1 1 1 3 2 4 2 3 3 3 7 7 6 8 9 10 3 5 4 3 2 4 3 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+                  ></div>
+                  <input
+                    id="pj-cutoff"
+                    disabled
+                    type="range"
+                    min="-1.50"
+                    max="1.50"
+                    step="0.05"
+                    value="0"
+                    aria-describedby="pj-desc">
+                  <div class="pj-readout">
+                    <label for="pj-cutoff">Threshold <span id="pj-value">0.00</span></label>
+                    <span id="pj-score">92.8% correct</span
+                    ><button type="button" id="pj-reset" disabled>Reset</button>
+                  </div>
+                </div>
+                <div class="pj-links">
+                  <a href="https://github.com/emmanuelaboah/Decision-Score-Histogram" target="_blank" rel="noopener"
+                    >GitHub</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Decision-Score-Histogram/blob/main/examples/thresholds.ipynb"
+                    target="_blank"
+                    rel="noopener"
+                    >Notebook</a
+                  ><a href="https://doi.org/10.3390/jcp2020012" target="_blank" rel="noopener">Paper</a>
+                </div>
+              </article>
+              <article class="pj-entry" id="project-faces" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Computer vision · Python</div>
+                  <h3>Face detection, landmark estimation and recognition</h3>
+                  <p>
+                    The detector found all eight faces in this photo. The recognition script compares face
+                    embeddings and labels unmatched faces as unknown.
+                  </p>
+                </div>
+                <div class="pj-compare">
+                  <a
+                    href="assets/images/projects/face-boxes.webp"
+                    class="pj-visual"
+                    aria-haspopup="dialog"
+                    aria-label="Enlarge figure for Face detection, landmark estimation and recognition"
+                  >
+                    <span class="pj-frame figure-face-boxes"
+                      ><img
+                        src="assets/images/projects/face-boxes.webp"
+                        alt="The detector places a red box around each of the eight faces in the photograph."
+                        width="612"
+                        height="408"
+                        loading="lazy"
+                        decoding="async"><img
+                        src="assets/images/projects/face-landmarks.webp"
+                        alt="Blue contours trace the eyes, eyebrows, nose, lips and jawline of each face in the same photograph."
+                        width="612"
+                        height="408"
+                        hidden
+                        loading="lazy"
+                        decoding="async"></span
+                    ><span class="pj-enlarge"
+                      ><svg
+                        aria-hidden="true"
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                    ></span>
+                  </a>
+                  <div hidden class="pj-switch" role="group" aria-label="Face annotations">
+                    <button type="button" data-view="0" aria-pressed="true">Boxes</button>
+                    <button type="button" data-view="1" aria-pressed="false">Landmarks</button>
+                  </div>
+                </div>
+                <div class="pj-links">
+                  <a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/blob/master/facial%20recognition/face_detection/detect_faces.py"
+                    target="_blank"
+                    rel="noopener"
+                    >Detector</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/blob/master/facial%20recognition/facial_feature_detection/facial_feature_detection.py"
+                    target="_blank"
+                    rel="noopener"
+                    >Landmark estimator</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/blob/master/facial%20recognition/facial_recognition_system/facial_recognition.py"
+                    target="_blank"
+                    rel="noopener"
+                    >Matcher</a
+                  >
+                </div>
+              </article>
+              <article class="pj-entry" id="project-tlight" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Industrial control · Anomaly detection</div>
+                  <h3>TLIGHT traffic signal benchmark</h3>
+                  <p>
+                    The benchmark compares four methods on five test sets. At a 10% anomaly rate, Isolation Forest
+                    missed 56.8% of anomalies in one set and none in another.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/traffic-signals.webp"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for TLIGHT traffic signal benchmark"
+                >
+                  <span class="pj-frame figure-traffic-signals">
+                    <img
+                      src="assets/images/projects/traffic-signals.webp"
+                      alt="False alarms and missed anomalies for four methods across five offline test sets from a traffic light controller."
+                      loading="lazy"
+                      width="1600"
+                      height="1008"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a href="https://github.com/emmanuelaboah/TLIGHT-SYSTEM" target="_blank" rel="noopener">GitHub</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/TLIGHT-SYSTEM/tree/main/Dataset"
+                    target="_blank"
+                    rel="noopener"
+                    >Dataset</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/TLIGHT-SYSTEM/blob/main/docs/reference.csv"
+                    target="_blank"
+                    rel="noopener"
+                    >Results</a
+                  >
+                </div>
+              </article>
+              <article class="pj-entry" id="project-sensors" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Multivariate anomaly detection</div>
+                  <h3>Detecting changes in sensor correlations</h3>
+                  <p>
+                    Across ten synthetic trials, COPOD ranked anomalies best when both readings shifted. Mahalanobis
+                    distance led when their correlation reversed.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/correlations.webp"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for Detecting changes in sensor correlations"
+                >
+                  <span class="pj-frame figure-correlations">
+                    <img
+                      src="assets/images/projects/correlations.webp"
+                      alt="COPOD scored 0.902 average precision on the shift. Mahalanobis distance scored 0.739 on the correlation reversal."
+                      loading="lazy"
+                      width="1500"
+                      height="1020"
+                      srcset="
+                        assets/images/projects/correlations-small.webp  768w,
+                        assets/images/projects/correlations.webp       1500w
+                      "
+                      sizes="(max-width: 680px) 92vw, 340px"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a href="https://github.com/emmanuelaboah/Anomaly_Detection" target="_blank" rel="noopener"
+                    >GitHub</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Anomaly_Detection/blob/master/COPOD/copod_synthetic.ipynb"
+                    target="_blank"
+                    rel="noopener"
+                    >Notebook</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Anomaly_Detection/blob/master/docs/metrics.csv"
+                    target="_blank"
+                    rel="noopener"
+                    >Results</a
+                  >
+                </div>
+              </article>
+              <article class="pj-entry" id="project-digits" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Computer vision · Data augmentation</div>
+                  <h3>Digit recognition under a one-pixel shift</h3>
+                  <p>
+                    Shifting handwritten digits one pixel right cut accuracy from 99.1% to 53.6%. Training with
+                    shifted copies raised it to 99.8% on the same test.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/digits.webp"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for Digit recognition under a one-pixel shift"
+                >
+                  <span class="pj-frame figure-digits">
+                    <img
+                      src="assets/images/projects/digits.webp"
+                      alt="The same digit shifted left and right. With augmentation, accuracy reaches 98.7% on left shifts and 99.8% on right shifts."
+                      loading="lazy"
+                      width="1500"
+                      height="765"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/tree/master/Image_recognition"
+                    target="_blank"
+                    rel="noopener"
+                    >Study</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/blob/master/studies.ipynb"
+                    target="_blank"
+                    rel="noopener"
+                    >Notebook</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/blob/master/docs/vision.csv"
+                    target="_blank"
+                    rel="noopener"
+                    >Results</a
+                  >
+                </div>
+              </article>
+              <details class="pj-more">
+                <summary>
+                  More machine learning studies<svg
+                    aria-hidden="true"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/tree/master/Business%20Case%20Study"
+                    target="_blank"
+                    rel="noopener"
+                    >Calibrating audiobook purchase predictions</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/tree/master/sales%20forecasting"
+                    target="_blank"
+                    rel="noopener"
+                    >Game earnings prediction</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Machine-Learning-and-Data-Science/tree/master/Cluster%20Analysis-KMeans"
+                    target="_blank"
+                    rel="noopener"
+                    >K-means clustering</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Anomaly_Detection/tree/master/Intrusion%20Detection%20Project"
+                    target="_blank"
+                    rel="noopener"
+                    >Intrusion detection with decision trees</a
+                  >
+                </div>
+              </details>
+            </section>
+            <section id="systems" tabindex="-1">
+              <div class="pj-heading">
+                <h2>Software</h2>
+                <a href="#wrapper"
+                  >Back to top
+                  <svg
+                    aria-hidden="true"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 20V4m-6 6 6-6 6 6" /></svg
+                ></a>
+              </div>
+              <article class="pj-entry" id="project-clipping" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">C · LLVM</div>
+                  <h3>Software reverse engineering and compiler optimization</h3>
+                  <p>
+                    Clang replaced two branches in an 8-bit clipping function with a minimum and a maximum. The
+                    original and optimized builds agreed with the reference on all 65,536 input pairs.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/clipping.webp"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for Software reverse engineering and compiler optimization"
+                >
+                  <span class="pj-frame figure-clipping">
+                    <img
+                      src="assets/images/projects/clipping.webp"
+                      alt="At -O0, the program tests two conditions. At -O2, the same function uses a signed minimum followed by a signed maximum."
+                      loading="lazy"
+                      width="1500"
+                      height="763"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a href="https://github.com/emmanuelaboah/Reverse_Eng._of_Software" target="_blank" rel="noopener"
+                    >Analysis</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Reverse_Eng._of_Software/blob/master/clipping/clip.c"
+                    target="_blank"
+                    rel="noopener"
+                    >Code</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Reverse_Eng._of_Software/blob/master/clipping/test_clip.c"
+                    target="_blank"
+                    rel="noopener"
+                    >Tests</a
+                  >
+                </div>
+              </article>
+              <article class="pj-entry" id="project-routes" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Search algorithms · Udacity</div>
+                  <h3>A* route planning</h3>
+                  <p>
+                    A* matched Dijkstra’s shortest distances for all 1,560 ordered pairs of intersections on a
+                    40-node map, expanding 71.8% fewer nodes.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/routes.webp"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for A* route planning"
+                >
+                  <span class="pj-frame figure-routes">
+                    <img
+                      src="assets/images/projects/routes.webp"
+                      alt="From intersection 8 to 24, A* expands 10 nodes and Dijkstra expands 35. Both find the same seven-road route."
+                      loading="lazy"
+                      width="1650"
+                      height="960"
+                      srcset="
+                        assets/images/projects/routes-small.webp  768w,
+                        assets/images/projects/routes.webp       1650w
+                      "
+                      sizes="(max-width: 680px) 92vw, 340px"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a
+                    href="https://github.com/emmanuelaboah/Route_Planner-Project/blob/master/student_code.py"
+                    target="_blank"
+                    rel="noopener"
+                    >Code</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Route_Planner-Project/blob/master/project_notebook.ipynb"
+                    target="_blank"
+                    rel="noopener"
+                    >Notebook</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Route_Planner-Project/blob/master/test_routes.py"
+                    target="_blank"
+                    rel="noopener"
+                    >Tests</a
+                  >
+                </div>
+              </article>
+              <details class="pj-more">
+                <summary>
+                  More software projects<svg
+                    aria-hidden="true"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <a
+                    href="https://github.com/emmanuelaboah/Show_Me_The_Data_Structures_Project/tree/master/LRU%20Cache"
+                    target="_blank"
+                    rel="noopener"
+                    >LRU cache</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Show_Me_The_Data_Structures_Project/tree/master/Huffman%20Coding"
+                    target="_blank"
+                    rel="noopener"
+                    >Huffman coding</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Problems_vs_Algorithms-Project/tree/master/Autocomplete%20with%20tries"
+                    target="_blank"
+                    rel="noopener"
+                    >Autocomplete with tries</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Problems_vs_Algorithms-Project/tree/master/HTTP%20Router"
+                    target="_blank"
+                    rel="noopener"
+                    >HTTP router</a
+                  >
+                </div>
+              </details>
+            </section>
+            <section id="hardware" tabindex="-1">
+              <div class="pj-heading">
+                <h2>Hardware</h2>
+                <a href="#wrapper"
+                  >Back to top
+                  <svg
+                    aria-hidden="true"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 20V4m-6 6 6-6 6 6" /></svg
+                ></a>
+              </div>
+              <article class="pj-entry" id="project-timing" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Embedded systems · C · <time datetime="2018">2018</time></div>
+                  <h3>PIC24 intersection controller</h3>
+                  <p>
+                    The controller switches schedules after 20 cycles. A host test checks 480 output patterns and
+                    timer thresholds across both schedules.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/timing.webp"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for PIC24 intersection controller"
+                >
+                  <span class="pj-frame figure-timing">
+                    <img
+                      src="assets/images/projects/timing.webp"
+                      alt="The same sequence takes 206,000 programmed timer counts in cycles 1–20 and 420,000 counts in cycles 21–60."
+                      loading="lazy"
+                      width="1650"
+                      height="688"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a
+                    href="https://github.com/emmanuelaboah/Computer_Architecture/blob/master/Traffic_light_intersection/traffic_light.c"
+                    target="_blank"
+                    rel="noopener"
+                    >Firmware</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Computer_Architecture/blob/master/Traffic_light_intersection/schedule.h"
+                    target="_blank"
+                    rel="noopener"
+                    >Schedule</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Computer_Architecture/blob/master/tests/test_schedule.c"
+                    target="_blank"
+                    rel="noopener"
+                    >Tests</a
+                  >
+                </div>
+              </article>
+              <article class="pj-entry" id="project-adder" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Digital logic · LTspice · <time datetime="2019">2019</time></div>
+                  <h3>16-bit carry-lookahead adder</h3>
+                  <p>
+                    Four 4-bit blocks compute carries in parallel to speed up addition. LTspice simulations
+                    verified the sums and carries.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/carry-lookahead.svg"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for 16-bit carry-lookahead adder"
+                >
+                  <span class="pj-frame figure-logic">
+                    <img
+                      src="assets/images/projects/carry-lookahead.svg"
+                      alt="Four 4-bit groups send propagate (P) and generate (G) signals to shared logic that computes the carries at bits 4, 8, 12 and 16."
+                      loading="lazy"
+                      width="1200"
+                      height="624"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a
+                    href="https://www.researchgate.net/publication/343982099_Design_and_Implementation_of_a_16_Bit_Carry-_Lookahead_Adder"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Design report for 16-bit carry-lookahead adder on ResearchGate"
+                    >Design report</a
+                  >
+                </div>
+              </article>
+              <article class="pj-entry" id="project-decoder" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Digital logic · CMOS · <time datetime="2019">2019</time></div>
+                  <h3>32 × 64-bit register file decoder</h3>
+                  <p>
+                    Moving from two to five stages reduced estimated delay by 56%. A sixth stage increased
+                    it slightly.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/decoder-delay.svg"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for the 32 × 64-bit register file decoder"
+                >
+                  <span class="pj-frame figure-logic">
+                    <img
+                      src="assets/images/projects/decoder-delay.svg"
+                      alt="Estimated delays for two through six stages were 59.54, 33.85, 27.44, 26.44 and 26.82 normalized units. Delay rose slightly with a sixth stage."
+                      loading="lazy"
+                      width="1200"
+                      height="624"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a
+                    href="https://www.researchgate.net/publication/343982463_Design_of_a_Decoder_with_32-word_Register_File_and_64-bit_Word_using_CMOS_Devices"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Design report for the 32 × 64-bit register file decoder on ResearchGate"
+                    >Design report</a
+                  >
+                </div>
+              </article>
+              <article class="pj-entry" id="project-amplifier" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Analog circuits · <time datetime="2018">2018</time></div>
+                  <h3>Three-stage amplifier</h3>
+                  <p>
+                    The Multisim model tests a design for 60 dB of gain and a lower cutoff frequency near 400 Hz.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/amplifier.webp"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for Three-stage amplifier"
+                >
+                  <span class="pj-frame figure-amplifier">
+                    <img
+                      src="assets/images/projects/amplifier.webp"
+                      alt="Original schematic of the three amplifier stages, their bias networks and coupling capacitors."
+                      loading="lazy"
+                      width="1132"
+                      height="350"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a
+                    href="https://www.researchgate.net/publication/348447080_Design_and_Implementation_of_a_Three-stage_Amplifier"
+                    target="_blank"
+                    rel="noopener"
+                    >Design report</a
+                  >
+                </div>
+              </article>
+              <article class="pj-entry" id="project-leds" tabindex="-1">
+                <div class="pj-copy">
+                  <div class="pj-tag">Microcontrollers · C · <time datetime="2018">2018</time></div>
+                  <h3>Interrupt-driven LED control</h3>
+                  <p>
+                    A Timer2 interrupt toggles two LEDs on a PIC24. A separate switch interrupt pauses or restarts
+                    the timer.
+                  </p>
+                </div>
+                <a
+                  href="assets/images/projects/switch.webp"
+                  class="pj-visual"
+                  aria-haspopup="dialog"
+                  aria-label="Enlarge figure for Interrupt-driven LED control"
+                >
+                  <span class="pj-frame figure-switch">
+                    <img
+                      src="assets/images/projects/switch.webp"
+                      alt="The PIC24 reads a switch on RB13 and drives the two LEDs through RB1 and RB4."
+                      loading="lazy"
+                      width="1132"
+                      height="468"> </span
+                  ><span class="pj-enlarge"
+                    ><svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7" /></svg
+                  ></span>
+                </a>
+                <div class="pj-links">
+                  <a
+                    href="https://github.com/emmanuelaboah/Computer_Architecture/blob/master/LED%20Blinking/led_blinking.c"
+                    target="_blank"
+                    rel="noopener"
+                    >Firmware</a
+                  ><a
+                    href="https://github.com/emmanuelaboah/Computer_Architecture/blob/master/LED%20Blinking/LED_Blinking_PIC24.pdf"
+                    target="_blank"
+                    rel="noopener"
+                    >Lab report</a
+                  >
+                </div>
+              </article>
+              <details class="pj-more">
+                <summary>
+                  More hardware designs<svg
+                    aria-hidden="true"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <a
+                    href="https://github.com/emmanuelaboah/Computer_Architecture/tree/master/SPI_master_slave_comm."
+                    target="_blank"
+                    rel="noopener"
+                    >SPI communication between two PIC boards</a
+                  >
+                </div>
+              </details>
+            </section>
+            <dialog id="pj-view" aria-labelledby="pj-title">
+              <div class="pj-toolbar">
+                <h2 id="pj-title">Project figure</h2>
+                <button type="button" class="pj-zoom" aria-pressed="false">Zoom in</button>
+                <button type="button" class="pj-close" aria-label="Close figure" autofocus>
+                  <svg
+                    aria-hidden="true"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 5l14 14M19 5 5 19" />
+                  </svg>
+                </button>
+              </div>
+              <section class="pj-canvas" tabindex="0" aria-label="Project figure"></section>
+              <div class="pj-note"><p class="pj-caption" aria-live="polite"></p></div>
+            </dialog>
+          </section>
+        </div>
+      </main>
+      <footer id="footer">
+        <div class="inner">
+          <a class="contact" href="mailto:emmanuelaboah01@gmail.com"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+            >
+              <rect x="2.25" y="4.5" width="19.5" height="15" rx="2.5" />
+              <path d="M3 6l9 7 9-7" /></svg
+            ><span>Get in touch</span></a
+          >
+        </div>
+      </footer>
+    </div>
+    <nav id="menu" aria-label="Site menu">
+      <div class="inner">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="intro.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="work.html">Experience</a></li>
+          <li><a href="honors.html">Awards</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="writing.html">Talks &amp; Writing</a></li>
+          <li><a href="mailto:emmanuelaboah01@gmail.com">Contact</a></li>
+        </ul>
+        <small
+          >Adapted from <a href="https://html5up.net/phantom">Phantom by HTML5 UP</a> ·
+          <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small
+        >
+      </div>
+      <button class="close" type="button" aria-label="Close menu" hidden></button>
+    </nav>
+  </body>
+</html>
