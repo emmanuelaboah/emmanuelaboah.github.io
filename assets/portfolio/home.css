@@ -332,97 +332,96 @@ h1 span {
   margin-right: 6px;
 }
 
-/* Phantom tile layout with independent artwork and text layers. */
+/* Each link has a single decorative surface. Only that surface lifts on hover. */
 .tiles {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  gap: clamp(20px, 3.6vw, 42px);
   isolation: isolate;
-  position: relative;
 }
-.tiles .style1 {
+.tile-about {
   --i: 0;
-  --light: #f79ab1;
-  --hue: #e27592;
-  --deep: #ad436a;
+  --surface: linear-gradient(175deg, #e88a9a, #df8294 53%, #d87b8d);
 }
-.tiles .style2 {
+.tile-research {
   --i: 1;
-  --light: #8ccff6;
-  --hue: #5aa6de;
-  --deep: #29649c;
+  --surface: linear-gradient(120deg, #78bee8, #7ac1ea 35%, #68aed7);
 }
-.tiles .style3 {
+.tile-experience {
   --i: 2;
-  --light: #80d2c4;
-  --hue: #49afa0;
-  --deep: #176960;
+  --surface: radial-gradient(ellipse at 49% 23%, #74b9ad, #65aca2);
+  --art-primary: translate(1.5%, -3%) scale(1.04);
+  --art-secondary: translate(-1.5%, 3%) scale(1.04);
 }
-.tiles .style4 {
+.tile-awards {
   --i: 3;
-  --light: #e78ebf;
-  --hue: #c35f9e;
-  --deep: #863666;
+  --surface: radial-gradient(ellipse at 48% 95%, #ad5686, #c8719f 80%);
 }
-.tiles .style5 {
+.tile-projects {
   --i: 4;
-  --light: #c5a7e2;
-  --hue: #9e7aca;
-  --deep: #755194;
+  --surface: linear-gradient(125deg, #b496cf, #af8fcb 52%, #a887c3);
+  --art-primary: translate(3%, -1%) scale(1.06);
+  --art-secondary: translate(-2%, 2%) scale(1.04);
 }
-.tiles .style6 {
+.tile-writing {
   --i: 5;
-  --light: #9baff4;
-  --hue: #788fe5;
-  --deep: #415baa;
+  --surface: linear-gradient(175deg, #8ea3e9, #808fd2 55%, #7685c5);
 }
-.tiles article {
+.tile {
+  --tile-ease: cubic-bezier(0.2, 0.75, 0.27, 1);
+  --tile-pop: translateY(-3px) scale(1.05);
+  --caption-gap: 22px;
   aspect-ratio: 1.44;
   min-width: 0;
-  position: relative;
-  color: white;
-}
-.tiles article:is(:hover, :focus-within) {
-  z-index: 2;
-}
-.tiles article > .image {
-  display: block;
-  position: relative;
-  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
   border-radius: 6px;
   isolation: isolate;
-  overflow: hidden;
-  background: #263752;
+  position: relative;
+  text-align: center;
 }
-.tiles article > .image img {
+.tile,
+.tile:hover {
+  color: white;
+}
+.tile:focus-visible {
+  outline: 2px solid #243a52;
+  outline-offset: 4px;
+}
+.tile-surface {
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.5;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: inherit;
+  background: var(--surface);
+  pointer-events: none;
+  transition:
+    transform var(--tile-time, 230ms) var(--tile-ease),
+    box-shadow 0.29s ease;
 }
-.tiles .image::before,
-.tiles .image::after {
+.tile-surface::after {
   content: '';
   position: absolute;
   inset: 0;
-  pointer-events: none;
+  background: #112038;
+  opacity: var(--shade, 0);
+  transition: opacity 0.28s ease;
 }
-.tiles .image::before {
-  z-index: 1;
-  background: linear-gradient(145deg, var(--light), var(--hue) 54%, var(--deep));
-}
-.tiles .image::after {
-  z-index: 4;
-  background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.12));
-}
-.tiles .art {
-  pointer-events: none;
+.tile .art {
   position: absolute;
   inset: -8%;
-  z-index: 3;
+  color: white;
+  opacity: var(--line-opacity, 0.94);
   mask-image: radial-gradient(ellipse 68% 40% at 50% 50%, #0002 20%, #0003 45%, #000 78%);
+  transform: translate(calc(var(--x, 0px) * 0.55), calc(var(--y, 0px) * 0.55));
+  transition:
+    transform 0.58s var(--tile-ease),
+    opacity 0.35s ease;
 }
 .art svg {
   width: 100%;
@@ -431,52 +430,90 @@ h1 span {
 }
 .art g {
   transform-origin: center;
+  transform: var(--first, none);
+  transition: transform 0.72s cubic-bezier(0.16, 0.75, 0.27, 1);
 }
 .art g + g {
   transform-origin: 60% 30%;
-}
-.tiles article > a {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  isolation: isolate;
-  text-align: center;
-  padding: 16px;
-  color: white;
-  border-radius: 6px;
+  transform: var(--second, none);
+  transition-duration: 0.86s;
 }
 .tiles h2 {
+  position: relative;
   font-size: clamp(15px, 1.5vw, 19px);
   font-weight: 750;
+  text-shadow: 0 1px 4px rgb(21 35 53 / 36%), 0 0 1px rgb(21 35 53 / 28%);
   line-height: 1.5;
   letter-spacing: 0.19em;
   text-transform: uppercase;
   padding-left: 0.16em;
-  text-shadow: 0 1px 6px rgba(18, 27, 48, 0.42);
   text-wrap: balance;
 }
-.tiles .content {
+.tiles h2::after {
+  content: '';
+  position: absolute;
+  height: 1px;
+  width: 30px;
+  left: calc(50% - 15px);
+  bottom: calc(var(--caption-gap) * -0.46);
+  background: #ffffffc9;
+  transform: scaleX(var(--reveal, 0));
+  opacity: var(--reveal, 0);
+  transition:
+    transform 0.32s var(--tile-ease) var(--line-delay, 0s),
+    opacity 0.16s ease;
+}
+.tile .content {
   display: grid;
   max-width: 27ch;
   font-size: clamp(13px, 1.23vw, 15px);
   line-height: 1.45;
-  font-weight: 400;
-  letter-spacing: 0;
+  opacity: var(--reveal, 0);
+  grid-template-rows: var(--open-size, 0fr);
+  transform: translateY(var(--caption-offset, 7px));
+  pointer-events: none;
+  transition:
+    grid-template-rows 0.32s var(--tile-ease),
+    transform 0.3s var(--tile-ease),
+    opacity 0.15s ease;
 }
-.tiles .content p {
+.tile .content p {
   min-height: 0;
   text-wrap: balance;
 }
-.tiles .content p::before {
+.tile .content p::before {
   content: '';
   display: block;
+  height: var(--caption-gap);
+}
+.tile:is(:hover, :focus-visible) {
+  z-index: 2;
+  --shade: 0.62;
+  --line-opacity: 0.82;
+  --line-delay: 65ms;
+  --reveal: 1;
+  --open-size: 1fr;
+  --caption-offset: 0px;
+}
+.tile:is(:hover, :focus-visible) .content {
+  transition:
+    grid-template-rows 0.35s var(--tile-ease),
+    transform 0.34s var(--tile-ease) 0.06s,
+    opacity 0.22s ease 0.09s;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .tile:hover {
+    --tile-time: 340ms;
+    --first: var(--art-primary, rotate(7deg) scale(1.09));
+    --second: var(--art-secondary, rotate(-6deg) scale(1.06));
+  }
+  .tile:hover .tile-surface {
+    transform: var(--tile-pop);
+    box-shadow: 0 16px 29px -14px #101f3d69, 0 4px 9px -4px #101f3d24;
+  }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .tiles article {
+  .tile {
     animation: rise 0.48s cubic-bezier(0.2, 0.75, 0.27, 1) calc(var(--i) * 45ms) backwards;
   }
   @keyframes rise {
@@ -522,13 +559,11 @@ h1 span {
   }
 }
 @media (max-width: 950px) {
-  .tiles article {
-    aspect-ratio: 1.18;
-  }
-}
-@media (max-width: 900px) {
   .tiles {
-    gap: 15px;
+    gap: 24px;
+  }
+  .tile {
+    aspect-ratio: 1.18;
   }
 }
 @media (max-width: 760px) {
@@ -688,17 +723,21 @@ h1 span {
   }
   .tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    gap: 16px;
   }
-  .tiles article {
+  .tile {
+    --tile-pop: translateY(-1px) scale(1.026);
+    --caption-gap: 14px;
     aspect-ratio: 1.29;
   }
 }
 @media (max-width: 530px) {
-  .tiles article > a {
+  .tile {
+    --caption-gap: 10px;
+    aspect-ratio: 1.12;
     padding: 6px;
   }
-  .tiles .content {
+  .tile .content {
     font-size: 12px;
     line-height: 1.3;
   }
@@ -706,8 +745,9 @@ h1 span {
     font-size: 13px;
     letter-spacing: 0.12em;
   }
-  .tiles article {
-    aspect-ratio: 1.12;
+  .tiles h2::after {
+    width: 20px;
+    left: calc(50% - 10px);
   }
 }
 @media (max-width: 399px) {
@@ -762,176 +802,21 @@ h1 span {
   }
 }
 @media (hover: none) {
-  .tiles .content {
+  .tile:not(:focus-visible) .content {
     display: none;
   }
-  .tiles a:focus-visible .content {
-    display: grid;
-  }
-}
-/* Homepage tile motion. The link and text never scale with the artwork. */
-.tiles article {
-  --tile-ease: cubic-bezier(0.2, 0.75, 0.27, 1);
-  --tile-pop: translateY(-3px) scale(1.05);
-  --tile-time: 230ms;
-  --caption-gap: 22px;
-  --shade: transparent;
-  --tile-ink: 0.97;
-  --line-opacity: 0.94;
-  --art-primary: rotate(7deg) scale(1.09);
-  --art-secondary: rotate(-6deg) scale(1.06);
-}
-.tiles article.style3 {
-  --art-primary: translate(1.5%, -3%) scale(1.04);
-  --art-secondary: translate(-1.5%, 3%) scale(1.04);
-}
-.tiles article.style5 {
-  --art-primary: translate(3%, -1%) scale(1.06);
-  --art-secondary: translate(-2%, 2%) scale(1.04);
-}
-.tiles article > a {
-  background: transparent;
-  transform: none;
-  transition: none;
-}
-.tiles article > a::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  background: linear-gradient(
-      158deg,
-      transparent 0%,
-      rgba(15, 23, 56, 0.19) 22%,
-      rgba(16, 26, 62, 0.46) 43%,
-      rgba(16, 26, 62, 0.44) 55%,
-      rgba(18, 19, 51, 0.14) 82%,
-      transparent
-    )
-    var(--shade);
-}
-.tiles article > .image,
-.tiles article > a::before {
-  transform: var(--tile-lift, none);
-  transition:
-    transform var(--tile-time) var(--tile-ease),
-    background-color 0.28s ease,
-    box-shadow 0.29s ease;
-}
-.tiles article > .image {
-  box-shadow: var(--tile-shadow, none);
-}
-.tiles article > .image::before {
-  opacity: var(--tile-ink);
-  transition: opacity 0.34s ease;
-}
-.tiles article > .image::after {
-  opacity: 0.08;
-}
-.tiles article .art {
-  opacity: var(--line-opacity);
-  transform: translate(calc(var(--x, 0px) * 0.55), calc(var(--y, 0px) * 0.55));
-  transition:
-    transform 0.58s var(--tile-ease),
-    opacity 0.35s ease;
-}
-.tiles .art g {
-  transform: var(--first, none);
-  transition: transform 0.72s cubic-bezier(0.16, 0.75, 0.27, 1);
-}
-.tiles .art g + g {
-  transform: var(--second, none);
-  transition-duration: 0.86s;
-}
-.tiles article > a h2 {
-  position: relative;
-}
-.tiles article > a h2::after {
-  content: '';
-  position: absolute;
-  height: 1px;
-  width: 30px;
-  left: calc(50% - 15px);
-  bottom: calc(var(--caption-gap) * -0.46);
-  background: #ffffffc9;
-  transform: scaleX(var(--line-length, 0));
-  opacity: var(--reveal, 0);
-  transition:
-    transform 0.32s var(--tile-ease) var(--line-delay, 0s),
-    opacity 0.16s ease;
-}
-.tiles article > a .content {
-  opacity: var(--reveal, 0);
-  grid-template-rows: var(--open-size, 0fr);
-  max-height: none;
-  transform: translateY(var(--caption-offset, 7px));
-  pointer-events: none;
-  transition:
-    grid-template-rows 0.32s var(--tile-ease),
-    transform 0.3s var(--tile-ease),
-    opacity 0.15s ease;
-}
-.tiles article > a .content p {
-  overflow: visible;
-}
-.tiles article > a .content p:before {
-  height: var(--caption-gap);
-}
-.tiles article:is(:hover, :has(> a:focus-visible)) {
-  --shade: #101f3d61;
-  --tile-ink: 0.62;
-  --line-opacity: 0.82;
-  --line-length: 1;
-  --line-delay: 65ms;
-  --reveal: 1;
-  --open-size: 1fr;
-  --caption-offset: 0px;
-}
-.tiles article:is(:hover, :has(> a:focus-visible)) > a .content {
-  transition:
-    grid-template-rows 0.35s var(--tile-ease),
-    transform 0.34s var(--tile-ease) 0.06s,
-    opacity 0.22s ease 0.09s;
-}
-.tiles article > a:focus-visible {
-  outline: 2px solid #243a52;
-  outline-offset: 4px;
-}
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .tiles article:hover {
-    --tile-lift: var(--tile-pop);
-    --tile-time: 340ms;
-    --tile-shadow: 0 16px 29px -14px #101f3d69, 0 4px 9px -4px #101f3d24;
-    --first: var(--art-primary);
-    --second: var(--art-secondary);
-  }
-}
-@media (max-width: 760px) {
-  .tiles article {
-    --tile-pop: translateY(-1px) scale(1.026);
-    --caption-gap: 14px;
-  }
-}
-@media (max-width: 530px) {
-  .tiles article {
-    --caption-gap: 10px;
-  }
-  .tiles article > a h2::after {
-    width: 20px;
-    left: calc(50% - 10px);
-  }
-}
-@media (hover: none) {
-  .tiles article:hover:not(:has(> a:focus-visible)) {
-    --line-length: 0;
+  .tile:hover:not(:focus-visible) {
     --reveal: 0;
-    --shade: transparent;
-    --tile-ink: 0.97;
     --line-opacity: 0.94;
+    --shade: 0;
   }
-  .tiles article > a:active::before {
-    background-color: #10213b59;
+  .tile:active:not(:focus-visible) .tile-surface::after {
+    opacity: 0.22;
     transition-duration: 0.08s;
+  }
+}
+@media (prefers-contrast: more) {
+  .tile .tile-surface::after {
+    opacity: max(0.52, var(--shade, 0));
   }
 }

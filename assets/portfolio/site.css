@@ -242,7 +242,7 @@ dialog:not([open]) {
   position: sticky;
   top: 0;
   z-index: 1;
-  margin: 0 0 16px;
+  margin-bottom: 6px;
   background: #202738;
   display: flex;
   align-items: center;
@@ -264,9 +264,6 @@ dialog:not([open]) {
   display: block;
   padding: 16px 0;
 }
-#menu li:first-child {
-  margin-top: -16px;
-}
 #menu a:is([aria-current], :hover),
 #menu button:hover {
   color: #ffbed0;
@@ -283,18 +280,6 @@ dialog:not([open]) {
   margin: 0 0 3px 10px;
   border-radius: 50%;
   background: currentColor;
-}
-#menu small {
-  display: block;
-  color: #c8d2e0;
-  font-size: 12px;
-  line-height: 1.8;
-  border-top: 1px solid #ffffff30;
-  padding: 15px 0;
-}
-#menu small a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 #menu .close {
   position: absolute;
@@ -415,6 +400,9 @@ dialog:not([open]) {
 #about strong {
   color: var(--ink);
   font-weight: 500;
+}
+#about .patent-count {
+  font-weight: 600;
 }
 #about p + p {
   margin-top: 1em;

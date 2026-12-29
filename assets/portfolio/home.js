@@ -28,7 +28,7 @@ controls.addEventListener('keydown', (event) => {
 });
 
 if (matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches) {
-  for (const card of document.querySelectorAll('.tiles article')) {
+  for (const card of document.querySelectorAll('.tile')) {
     card.addEventListener('pointermove', (event) => {
       if (event.pointerType !== 'mouse') return;
       const box = card.getBoundingClientRect();
